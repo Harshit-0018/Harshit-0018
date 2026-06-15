@@ -50,7 +50,7 @@ class HarshitSingh:
 
 - 🔭 Currently building **GenAI applications, LLM-based & Agentic AI architectures**
 - 🌍 **Open Source** — GSSoC'26 Mentee · FOSSASIA Backend Dev · eventyay (1.6k+ ⭐) · **1 PR Merged**
-- 🏆 **LeetCode Guardian** — Rating **2270** · Top **0.63% Globally**
+- 🏆 **LeetCode Guardian** — Rating **2314** · Top **0.5% Globally**
 - 🚀 **Senior Tech Lead @ Tathva** · Tech Team @ Ragam · Past Intern @ BHEL
 
 ---
