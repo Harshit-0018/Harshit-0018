@@ -36,7 +36,7 @@
 I enjoy building backend systems, cloud-native applications and AI-powered products. My interests include distributed systems, database design, agentic AI and solving challenging algorithmic problems.
 
 - 🔭 Currently building **backend services, cloud applications and AI agents**
-- 🏆 **LeetCode Guardian** — Peak Rating **2314 | Top 0.5%**
+- 🏆 **LeetCode Guardian** — Peak Rating **2380 | Top 0.36%**
 - 🧩 Solved **700+ DSA problems** across multiple platforms
 - 🌍 Open Source Contributor at **FOSSASIA & GSSoC '26**
 - ☁️ Exploring **AWS, distributed systems and event-driven architecture**
