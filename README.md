@@ -289,7 +289,7 @@ Contributing to an open-source event management platform through Django backend 
 
 ### National Institute of Technology Calicut
 
-**Bachelor of Technology — Mechanical Engineering | 2023–2027**
+**Bachelor of Technology | 2023–2027**
 
 | Position | Organization |
 |:---|:---|
